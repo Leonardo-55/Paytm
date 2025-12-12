@@ -1,0 +1,20 @@
+# Enforce consistent line endings across the repo
+
+# Auto-detect text files and normalize to LF
+* text=auto eol=lf
+
+# Explicitly enforce LF for common project files
+*.js     text eol=lf
+*.jsx    text eol=lf
+*.ts     text eol=lf
+*.tsx    text eol=lf
+*.json   text eol=lf
+*.css    text eol=lf
+*.scss   text eol=lf
+*.html   text eol=lf
+*.md     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+
+# Prevent Git from messing with node_modules
+node_modules/* -text
